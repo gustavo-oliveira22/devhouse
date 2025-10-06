@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <script>
+      !function(){
+        try{
+          const t=localStorage.getItem("devlib-theme")||"dark";
+          document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark")
+        }catch(e){}
+      }();
+    </script>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <title>TecnoAção — Biblioteca Dev</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">TA</div>
+        <div>
+          <h1>TecnoAção</h1>
+          <div class="lead">Recursos gratuitos para estudantes de desenvolvimento</div>
+        </div>
+      </div>
+      <div class="nav">
+        <a class="btn" href="index.html">Início</a>
+        <a class="btn" href="books.html">Livros</a>
+        <a class="btn" href="courses.html">Cursos</a>
+        <button class="toggle" onclick="toggleTheme()">
+          <img src="assets/sun.svg" style="width:18px;height:18px;opacity:0.9;margin-right:6px"/> Tema
+        </button>
+      </div>
+    </header>
+
+    <!-- Campo de busca -->
+    <div class="search">
+      <input id="search" placeholder="Buscar por curso, tecnologia ou tipo (ex: JavaScript, Git, vídeo)..." />
+      <button class="btn" onclick="document.getElementById('search').value='';document.getElementById('search').dispatchEvent(new Event('input'))">Limpar</button>
+    </div>
+
+    <!-- Seção de categorias centralizada -->
+    <main class="main-content">
+      <div class="hero-subcard card">
+        <h2>Explore por categoria</h2>
+        <p style="color:var(--muted);margin-top:6px">Conteúdo curado e gratuito — abra para ver recursos.</p>
+        <div class="grid" style="margin-top:12px">
+          <article class="card fade-in" data-tilt="true">
+            <h3>Front-end</h3>
+            <p>HTML, CSS, JavaScript, frameworks e UI/UX.</p>
+            <div style="margin-top:8px"><a class="btn" href="courses.html#frontend">Abrir</a></div>
+          </article>
+          <article class="card fade-in" data-tilt="true">
+            <h3>Back-end</h3>
+            <p>APIs, bancos de dados, autenticação e servidores.</p>
+            <div style="margin-top:8px"><a class="btn" href="courses.html#backend">Abrir</a></div>
+          </article>
+          <article class="card fade-in" data-tilt="true">
+            <h3>Data Science</h3>
+            <p>Python, pandas, machine learning e visualização de dados.</p>
+            <div style="margin-top:8px"><a class="btn" href="courses.html#datasci">Abrir</a></div>
+          </article>
+          <article class="card fade-in" data-tilt="true">
+            <h3>DevOps & Cloud</h3>
+            <p>Containers, CI/CD, infraestrutura e monitoramento.</p>
+            <div style="margin-top:8px"><a class="btn" href="courses.html#devops">Abrir</a></div>
+          </article>
+          <article class="card fade-in" data-tilt="true">
+            <h3>IA & Machine Learning</h3>
+            <p>Modelos, pipelines e ética em IA.</p>
+            <div style="margin-top:8px"><a class="btn" href="courses.html#ai">Abrir</a></div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <!-- Recursos principais -->
+    <section class="grid" aria-label="Recursos">
+      <article class="card">
+        <img class="thumb" src="https://image.lexica.art/full_webp/038dc879-3e27-48df-96cf-69623a4bdaae" alt="freecodecamp"/>
+        <h3>freeCodeCamp — Full Stack (Currículo)</h3>
+        <p>Currículo gratuito, baseado em projetos. Excelente para iniciantes e para formar portfólio.</p>
+        <div class="tags"><span class="tag">Curso</span><span class="tag">JavaScript</span></div>
+        <div style="margin-top:8px"><a class="btn" href="https://www.freecodecamp.org/" target="_blank">Visitar</a></div>
+      </article>
+
+      <article class="card">
+        <img class="thumb" src="https://image.lexica.art/full_webp/fc0f9140-e91c-4d01-903b-d18841d1680d" alt="mdn"/>
+        <h3>MDN Web Docs</h3>
+        <p>Documentação autoritativa para HTML, CSS e JavaScript — leitura e referência essenciais.</p>
+        <div class="tags"><span class="tag">Docs</span><span class="tag">Referência</span></div>
+        <div style="margin-top:8px"><a class="btn" href="https://developer.mozilla.org/" target="_blank">Abrir MDN</a></div>
+      </article>
+
+      <article class="card">
+        <img class="thumb" src="https://image.lexica.art/full_webp/1c40db4e-b469-4166-9ba3-633757a2371b" alt="w3schools"/>
+        <h3>W3Schools — Tutoriais</h3>
+        <p>Tutoriais práticos e exercícios para aprender HTML, CSS, JavaScript e muito mais.</p>
+        <div class="tags"><span class="tag">Tutoriais</span><span class="tag">Exercícios</span></div>
+        <div style="margin-top:8px"><a class="btn" href="https://www.w3schools.com/" target="_blank">Visitar</a></div>
+      </article>
+
+      <article class="card">
+        <img class="thumb" src="https://image.lexica.art/full_webp/9c36cacb-0178-48ac-b2e6-ca232bac3eac" alt="github skills"/>
+        <h3>GitHub Skills</h3>
+        <p>Cursos interativos para aprender Git e GitHub, ideal para colaborar em projetos reais.</p>
+        <div class="tags"><span class="tag">Interativo</span><span class="tag">Git</span></div>
+        <div style="margin-top:8px"><a class="btn" href="https://skills.github.com/" target="_blank">Abrir</a></div>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <div>TecnoAção • Tema: Claro / Escuro • Recursos gratuitos</div>
+      <div style="color:var(--muted)">Feito para projeto acadêmico — contato@tecnoacao.dev</div>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
